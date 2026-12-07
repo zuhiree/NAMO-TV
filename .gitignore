@@ -1,0 +1,8 @@
+# created on your computer when the tool runs — personal to your box, never commit
+backup/
+reports/
+.namo-device
+# build output and signing keys
+app/build/
+app/keystore/
+*.jks

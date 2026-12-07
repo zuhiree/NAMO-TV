@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark, full-screen, no action bar. The window background is replaced at runtime by the
+         wallpaper; this colour is what the instant start-up preview shows (no white flash). -->
+    <style name="NamoTheme" parent="@android:style/Theme.Material.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">@color/namo_bg</item>
+        <item name="android:colorBackground">@color/namo_bg</item>
+        <item name="android:colorAccent">@color/namo_accent</item>
+        <item name="android:colorPrimary">@color/namo_bg</item>
+        <item name="android:colorPrimaryDark">@color/namo_bg</item>
+        <item name="android:windowShowWallpaper">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+    <color name="namo_bg">#FF0A0E19</color>
+    <color name="namo_accent">#FF8B6CFF</color>
+</resources>

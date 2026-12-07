@@ -48,7 +48,9 @@ the exact commands, and a ready-made prompt you can paste into Claude so the AI 
 1. On the box: **Settings › About** (on some boxes *Settings › Device Preferences › About*) → press
    **Build number** 7 times → open **Developer options** → turn on **USB debugging** (ADB debugging).
    Note the box's **IP address** (Settings › Network).
-2. Download **`NAMO-TV.zip`** from [Releases](../../releases/latest) and unzip it into **Downloads**.
+2. Download **`NAMO-TV.zip`** from [Releases](../../releases/latest) and unzip it into **Downloads**
+   (or use the green **Code** button → **Download ZIP**; the folder is then `NAMO-TV-main`, so type
+   `cd ~/Downloads/NAMO-TV-main` below).
    Unzip Google's `platform-tools` into **Downloads** too (on Linux, `sudo apt install adb` also works).
 3. Open **Terminal** and run:
 
